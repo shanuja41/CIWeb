@@ -1,0 +1,85 @@
+<header
+  class="fixed top-0 left-0 w-full z-50 transition-all duration-300"
+  [class.bg-white]="!isScrolled"
+
+  [class.bg-white/95]="isScrolled"
+  [class.backdrop-blur-md]="isScrolled"
+  [class.shadow-lg]="isScrolled"
+>
+
+  <div
+    class="max-w-7xl mx-auto px-6 flex items-center justify-between transition-all duration-300"
+    [class.py-4]="!isScrolled"
+    [class.py-2]="isScrolled">
+
+    <div class="flex items-center gap-3">
+
+      <img
+        src="/logo.png"
+        alt="Connect Infiniq Group"
+        class="transition-all duration-300"
+        [class.h-20]="!isScrolled"
+        [class.h-14]="isScrolled"
+        [class.w-auto]="true"
+      />
+
+      <div>
+        <h1 class="font-bold text-lg leading-tight">
+          Connect Infiniq Group
+        </h1>
+
+        <p class="text-[10px] tracking-widest text-gray-500">
+          IT SOLUTIONS PROVIDER
+        </p>
+      </div>
+
+    </div>
+
+   <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+  <a
+    href="#home"
+    class="hover:text-gray-500 transition">
+    Home
+  </a>
+
+  <a
+    href="#about"
+    class="hover:text-gray-500 transition">
+    About Us
+  </a>
+
+  <a
+    href="#services"
+    class="hover:text-gray-500 transition">
+    Services
+  </a>
+
+  <a
+    href="#portfolio"
+    class="hover:text-gray-500 transition">
+    Portfolio
+  </a>
+
+  <a
+    href="#features"
+    class="hover:text-gray-500 transition">
+    Features
+  </a>
+
+  <a
+    href="#contact"
+    class="hover:text-gray-500 transition">
+    Contact Us
+  </a>
+
+</nav>
+
+    <button
+      class="bg-black text-white px-5 py-3 rounded-lg text-sm hover:bg-gray-800 transition">
+      Get In Touch
+    </button>
+
+  </div>
+
+</header>
