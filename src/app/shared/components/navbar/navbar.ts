@@ -18,10 +18,19 @@ export class Navbar {
   }
 
   toggleMenu() {
-    this.menuOpen.update((open) => !open);
+    this.menuOpen.update((open) => {
+      this.updateBodyScroll(!open);
+      return !open;
+    });
   }
 
   closeMenu() {
     this.menuOpen.set(false);
+    this.updateBodyScroll(false);
+  }
+
+  private updateBodyScroll(locked: boolean) {
+    document.body.style.overflow = locked ? 'hidden' : '';
+    document.body.style.touchAction = locked ? 'none' : '';
   }
 }

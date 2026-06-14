@@ -54,13 +54,13 @@
     </div>
   </div>
 
-  <div *ngIf="menuOpen()" class="fixed inset-0 z-50 flex">
+  <div *ngIf="menuOpen()" class="fixed inset-0 z-50 flex justify-end">
     <button
       class="absolute inset-0 bg-black/50"
       aria-label="Close menu"
       (click)="closeMenu()"></button>
 
-    <div class="relative ml-auto h-full w-full max-w-xs bg-white p-6 shadow-2xl">
+    <div class="relative ml-auto h-screen w-full max-w-full md:max-w-xs bg-white p-6 shadow-2xl overflow-y-auto">
       <div class="flex items-center justify-between gap-3">
         <div>
           <h2 class="text-lg font-semibold">Menu</h2>
@@ -75,14 +75,21 @@
         </button>
       </div>
 
-      <nav class="mt-8 flex flex-col gap-4 text-base">
-        <a href="#home" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Home</a>
-        <a href="#about" class="block text-gray-800 hover:text-black" (click)="closeMenu()">About Us</a>
-        <a href="#services" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Services</a>
-        <a href="#portfolio" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Portfolio</a>
-        <a href="#features" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Features</a>
-        <a href="#contact" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Contact Us</a>
+      <nav class="mt-8 flex flex-col items-center gap-4 text-base text-center">
+        <a href="#home" class="block w-full max-w-sm text-gray-800 hover:text-black" (click)="closeMenu()">Home</a>
+        <a href="#about" class="block w-full max-w-sm text-gray-800 hover:text-black" (click)="closeMenu()">About Us</a>
+        <a href="#services" class="block w-full max-w-sm text-gray-800 hover:text-black" (click)="closeMenu()">Services</a>
+        <a href="#portfolio" class="block w-full max-w-sm text-gray-800 hover:text-black" (click)="closeMenu()">Portfolio</a>
+        <a href="#features" class="block w-full max-w-sm text-gray-800 hover:text-black" (click)="closeMenu()">Features</a>
+        <a href="#contact" class="block w-full max-w-sm text-gray-800 hover:text-black" (click)="closeMenu()">Contact Us</a>
       </nav>
+
+      <button
+        class="mt-10 w-full max-w-sm rounded-lg bg-black px-5 py-3 text-sm font-medium text-white hover:bg-gray-900 transition"
+        type="button"
+        (click)="closeMenu()">
+        Get In Touch
+      </button>
     </div>
   </div>
 </header>
