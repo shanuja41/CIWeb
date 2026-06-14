@@ -3,11 +3,13 @@
   id="home">
 
   <div class="hero section">
-
     <div class="flex flex-col-reverse lg:flex-row items-center justify-center gap-12 w-full">
 
       <!-- Left Content -->
-      <div class="space-y-6 text-center lg:text-left max-w-2xl px-4 lg:px-0">
+      <div
+        @slideUp
+        class="space-y-6 text-center lg:text-left max-w-2xl px-4 lg:px-0">
+
         <p class="tracking-[0.4em] text-sm text-gray-500 mb-5">
           IT SOLUTIONS PROVIDER
         </p>
@@ -35,10 +37,14 @@
             About Us
           </button>
         </div>
+
       </div>
 
       <!-- Right Logo -->
-      <div class="flex justify-center w-full lg:w-auto px-4 lg:px-0">
+      <div
+        @slideDown
+        class="flex justify-center w-full lg:w-auto px-4 lg:px-0">
+
         <img
           src="/logo.png"
           alt="Connect Infiniq Group"
@@ -47,7 +53,4 @@
       </div>
 
     </div>
-
   </div>
-
-</section>

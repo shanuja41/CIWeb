@@ -1,9 +1,10 @@
 <section class="py-24 bg-white" id="features">
-
   <div class="max-w-7xl mx-auto px-6">
 
-    <div class="text-center mb-16">
-
+    <div
+      class="text-center mb-16 scroll-fade"
+      [class.show]="isVisible"
+    >
       <p class="tracking-[0.3em] text-gray-500 text-sm mb-3">
         WHY CHOOSE US
       </p>
@@ -11,12 +12,14 @@
       <h2 class="text-5xl font-bold">
         Powerful Features
       </h2>
-
     </div>
 
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 
-      <div class="text-center p-8 border rounded-2xl">
+      <div
+        class="feature-card scroll-fade delay-1"
+        [class.show]="isVisible"
+      >
         <h3 class="font-bold text-xl mb-4">
           Secure
         </h3>
@@ -26,7 +29,10 @@
         </p>
       </div>
 
-      <div class="text-center p-8 border rounded-2xl">
+      <div
+        class="feature-card scroll-fade delay-2"
+        [class.show]="isVisible"
+      >
         <h3 class="font-bold text-xl mb-4">
           Scalable
         </h3>
@@ -36,7 +42,10 @@
         </p>
       </div>
 
-      <div class="text-center p-8 border rounded-2xl">
+      <div
+        class="feature-card scroll-fade delay-3"
+        [class.show]="isVisible"
+      >
         <h3 class="font-bold text-xl mb-4">
           Fast
         </h3>
@@ -46,7 +55,10 @@
         </p>
       </div>
 
-      <div class="text-center p-8 border rounded-2xl">
+      <div
+        class="feature-card scroll-fade delay-4"
+        [class.show]="isVisible"
+      >
         <h3 class="font-bold text-xl mb-4">
           Support
         </h3>
@@ -59,5 +71,4 @@
     </div>
 
   </div>
-
 </section>
