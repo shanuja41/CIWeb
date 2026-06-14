@@ -1,19 +1,16 @@
 <header
   class="fixed top-0 left-0 w-full z-50 transition-all duration-300"
   [class.bg-white]="!isScrolled"
-
   [class.bg-white/95]="isScrolled"
   [class.backdrop-blur-md]="isScrolled"
   [class.shadow-lg]="isScrolled"
 >
-
   <div
     class="max-w-7xl mx-auto px-6 flex items-center justify-between transition-all duration-300"
     [class.py-4]="!isScrolled"
     [class.py-2]="isScrolled">
 
     <div class="flex items-center gap-3">
-
       <img
         src="/logo.png"
         alt="Connect Infiniq Group"
@@ -23,63 +20,69 @@
         [class.w-auto]="true"
       />
 
-      <div>
-        <h1 class="font-bold text-lg leading-tight">
-          Connect Infiniq Group
-        </h1>
-
-        <p class="text-[10px] tracking-widest text-gray-500">
-          IT SOLUTIONS PROVIDER
-        </p>
+      <div class="hidden sm:block">
+        <h1 class="font-bold text-lg leading-tight">Connect Infiniq Group</h1>
+        <p class="text-[10px] tracking-widest text-gray-500">IT SOLUTIONS PROVIDER</p>
       </div>
-
     </div>
 
-   <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#home" class="hover:text-gray-500 transition">Home</a>
+      <a href="#about" class="hover:text-gray-500 transition">About Us</a>
+      <a href="#services" class="hover:text-gray-500 transition">Services</a>
+      <a href="#portfolio" class="hover:text-gray-500 transition">Portfolio</a>
+      <a href="#features" class="hover:text-gray-500 transition">Features</a>
+      <a href="#contact" class="hover:text-gray-500 transition">Contact Us</a>
+    </nav>
 
-  <a
-    href="#home"
-    class="hover:text-gray-500 transition">
-    Home
-  </a>
+    <div class="flex items-center gap-3">
+      <button
+        class="hidden md:inline-flex bg-black text-white px-5 py-3 rounded-lg text-sm hover:bg-gray-800 transition"
+        type="button">
+        Get In Touch
+      </button>
 
-  <a
-    href="#about"
-    class="hover:text-gray-500 transition">
-    About Us
-  </a>
-
-  <a
-    href="#services"
-    class="hover:text-gray-500 transition">
-    Services
-  </a>
-
-  <a
-    href="#portfolio"
-    class="hover:text-gray-500 transition">
-    Portfolio
-  </a>
-
-  <a
-    href="#features"
-    class="hover:text-gray-500 transition">
-    Features
-  </a>
-
-  <a
-    href="#contact"
-    class="hover:text-gray-500 transition">
-    Contact Us
-  </a>
-
-</nav>
-
-    <button
-      class="bg-black text-white px-5 py-3 rounded-lg text-sm hover:bg-gray-800 transition">
-      Get In Touch
-    </button>
-
+      <button
+        class="inline-flex md:hidden items-center justify-center rounded-lg border border-gray-300 p-3 text-sm font-medium text-gray-700 hover:bg-gray-100 transition"
+        type="button"
+        aria-label="Open menu"
+        (click)="toggleMenu()">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
   </div>
 
+  <div *ngIf="menuOpen()" class="fixed inset-0 z-50 flex">
+    <button
+      class="absolute inset-0 bg-black/50"
+      aria-label="Close menu"
+      (click)="closeMenu()"></button>
+
+    <div class="relative ml-auto h-full w-full max-w-xs bg-white p-6 shadow-2xl">
+      <div class="flex items-center justify-between gap-3">
+        <div>
+          <h2 class="text-lg font-semibold">Menu</h2>
+          <p class="text-xs uppercase tracking-[0.3em] text-gray-500">Navigation</p>
+        </div>
+
+        <button
+          class="rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 transition"
+          type="button"
+          (click)="closeMenu()">
+          Close
+        </button>
+      </div>
+
+      <nav class="mt-8 flex flex-col gap-4 text-base">
+        <a href="#home" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Home</a>
+        <a href="#about" class="block text-gray-800 hover:text-black" (click)="closeMenu()">About Us</a>
+        <a href="#services" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Services</a>
+        <a href="#portfolio" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Portfolio</a>
+        <a href="#features" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Features</a>
+        <a href="#contact" class="block text-gray-800 hover:text-black" (click)="closeMenu()">Contact Us</a>
+      </nav>
+    </div>
+  </div>
 </header>
